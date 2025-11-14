@@ -1,0 +1,67 @@
+/* Встановлюємо шрифт */
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Scribble&display=swap');
+
+body {
+  font-family: 'Rubik Scribble', cursive;
+  background: linear-gradient(to bottom right, #e0ffe0, #ccffcc);
+  margin: 0;
+  padding: 0;
+  color: #003300;
+}
+
+header {
+  background-color: #2e8b57; /* насичено-зелений */
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+  color: #ffff66;
+  transform: scale(1.1);
+}
+
+main {
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.8);
+  margin: 30px auto;
+  max-width: 900px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 100, 0, 0.2);
+  animation: fadeIn 1s ease-in;
+}
+
+h1, h2 {
+  color: #006600;
+  text-shadow: 1px 1px 2px #99ff99;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #2e8b57;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Анімація */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
